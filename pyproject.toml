@@ -1,0 +1,9 @@
+[project]
+name = "vector-db-playground"
+version = "0.1.0"
+description = "Implementation of a ChromaDB when generating embeddings from a file"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.8",
+]
